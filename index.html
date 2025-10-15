@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form action="send.php" method="POST">
+            <fieldset>
+                <center><legend>FEEDBACK</legend></center>
+
+                <label for="username">Username:</label>
+                <input type="text" class="username" id="username" placeholder="Enter your username" name="username">
+
+                <label for="email">Email:</label>
+                <input type="emxail" class="email" id="email" placeholder="Enter your email" name="email">
+
+                <label for="message">Message:</label>
+                <textarea class="message" name="message" placeholder="Write your message..."></textarea>
+
+                <input type="submit" value="Submit" class="btn">
+            </fieldset>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
